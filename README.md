@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=220&section=header&text=Manoj%20Solanki&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=PhD%20Scholar%20|%20Department%20of%20Mathematics%20|%20IIT%20Guwahati&descAlignY=55"/>
+<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=220&section=header&text=Manoj%20Solanki&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=PhD%20Scholar%20|%20Department%20of%20Mathematics%20|%20IIT%20Guwahati&descAlignY=55"/>
 
 <h1 align="center">
 
@@ -120,6 +120,6 @@ scholar:
 <a href="mailto:manojms3063@gmail.com"><img src="https://skillicons.dev/icons?i=gmail"/></a>
 </p>
 
-<p align="center"><i>"Numbers don't lie — but sometimes they need a good algorithm to speak clearly."</i></p>
+<p align="center"><i>"Numbers don't lie — but sometimes they need a good algorithm to speak clearly."</i></p> 
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=120&section=footer"/> -->
